@@ -1,0 +1,473 @@
+{
+  "description": "Registry of Oasis Agritech kits. core_metrics are PROPOSED column names and units; columns_verified is false until each kit's real export has been checked against them. status 'planned' means the kit repository does not exist yet.",
+  "kits": [
+    {
+      "kit_slug": "herdwatch",
+      "display_name": "HerdWatch",
+      "repo_name": "ptadsp-observation-tools",
+      "domain": "Livestock & Dairy",
+      "primary_entity_type": "pen",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "skin_temp_c",
+          "unit": "degC"
+        },
+        {
+          "column": "movement_index",
+          "unit": "unitless"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "fish-activity-monitor",
+      "display_name": "Fish activity monitor",
+      "repo_name": "oasis-fish-monitoring",
+      "domain": "Aquaculture",
+      "primary_entity_type": "tank",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "activity_all",
+          "unit": "unitless"
+        },
+        {
+          "column": "activity_upper",
+          "unit": "unitless"
+        },
+        {
+          "column": "water_temp_c",
+          "unit": "degC"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "poultry-sound-monitor",
+      "display_name": "Poultry sound monitor",
+      "repo_name": "oasis-chicken-sounds-monitoring",
+      "domain": "Poultry",
+      "primary_entity_type": "barn",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "peck_rate_hz",
+          "unit": "1/s"
+        },
+        {
+          "column": "clip_energy",
+          "unit": "unitless"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "pivoteye",
+      "display_name": "PivotEye",
+      "repo_name": "oasis-pivoteye",
+      "domain": "Crops & Water",
+      "primary_entity_type": "pivot_zone",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "cwsi",
+          "unit": "unitless"
+        },
+        {
+          "column": "canopy_cover_pct",
+          "unit": "percent"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "hatch-listener",
+      "display_name": "Hatch listener",
+      "repo_name": "oasis-hatch-listener",
+      "domain": "Poultry",
+      "primary_entity_type": "incubator_tray",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "click_rate_hz",
+          "unit": "1/s"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "camel-curd-optics",
+      "display_name": "Camel Curd Optics",
+      "repo_name": "oasis-camel-curd-optics",
+      "domain": "Livestock & Dairy",
+      "primary_entity_type": "vat_batch",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ],
+        [
+          "site_id",
+          "batch_id"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "surface_sag_mm",
+          "unit": "mm"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "salinityeye",
+      "display_name": "SalinityEye",
+      "repo_name": "oasis-salinityeye",
+      "domain": "Crops & Water",
+      "primary_entity_type": "plot",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ],
+        [
+          "site_id",
+          "batch_id"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "ec_25c_ms_cm",
+          "unit": "mS/cm"
+        },
+        {
+          "column": "water_temp_c",
+          "unit": "degC"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "aquagreen",
+      "display_name": "AquaGreen",
+      "repo_name": "oasis-aquagreen",
+      "domain": "Aquaculture",
+      "primary_entity_type": "tank",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "cover_pct",
+          "unit": "percent"
+        },
+        {
+          "column": "fresh_mass_g",
+          "unit": "g"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "rumenmic",
+      "display_name": "RumenMic",
+      "repo_name": "oasis-rumenmic",
+      "domain": "Livestock & Dairy",
+      "primary_entity_type": "animal",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "rumination_rate_hz",
+          "unit": "1/s"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "bsf-pulse",
+      "display_name": "BSF-Pulse",
+      "repo_name": "oasis-bsf-pulse",
+      "domain": "Insects & Bio-Inputs",
+      "primary_entity_type": "bin",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ],
+        [
+          "site_id",
+          "batch_id"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "surface_temp_c",
+          "unit": "degC"
+        },
+        {
+          "column": "bin_mass_kg",
+          "unit": "kg"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "spectrafeed",
+      "display_name": "SpectraFeed",
+      "repo_name": "oasis-spectrafeed",
+      "domain": "Crops & Water",
+      "primary_entity_type": "lot",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ],
+        [
+          "site_id",
+          "batch_id"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "moisture_pred_pct",
+          "unit": "percent"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "pyroeye",
+      "display_name": "PyroEye",
+      "repo_name": "oasis-pyroeye",
+      "domain": "Insects & Bio-Inputs",
+      "primary_entity_type": "kiln_batch",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ],
+        [
+          "site_id",
+          "batch_id"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "core_temp_c",
+          "unit": "degC"
+        },
+        {
+          "column": "char_peak_temp_c",
+          "unit": "degC"
+        },
+        {
+          "column": "char_yield_frac",
+          "unit": "kg/kg"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "drumline",
+      "display_name": "Drumline",
+      "repo_name": "oasis-drumline",
+      "domain": "Crops & Water",
+      "primary_entity_type": "palm_tree",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "vibration_rms",
+          "unit": "unitless"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "wool-ridge",
+      "display_name": "Wool Ridge",
+      "repo_name": "oasis-wool-ridge",
+      "domain": "Crops & Water",
+      "primary_entity_type": "plot",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "marketable_kg_m3",
+          "unit": "kg/m3"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "kid-call",
+      "display_name": "Kid Call",
+      "repo_name": "oasis-kid-call",
+      "domain": "Livestock & Dairy",
+      "primary_entity_type": "animal",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "match_score",
+          "unit": "unitless"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "frasspulse",
+      "display_name": "FrassPulse",
+      "repo_name": "oasis-frasspulse",
+      "domain": "Insects & Bio-Inputs",
+      "primary_entity_type": "bin",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ],
+        [
+          "site_id",
+          "batch_id"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "core_temp_c",
+          "unit": "degC"
+        },
+        {
+          "column": "nh3_ppm",
+          "unit": "ppm"
+        }
+      ],
+      "status": "planned",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "stempulse",
+      "display_name": "StemPulse",
+      "repo_name": "oasis-stempulse",
+      "domain": "Crops & Water",
+      "primary_entity_type": "plot",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "sap_flux_density",
+          "unit": "m3/m2/s"
+        }
+      ],
+      "status": "planned",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "milkconduct",
+      "display_name": "MilkConduct",
+      "repo_name": "oasis-milkconduct",
+      "domain": "Livestock & Dairy",
+      "primary_entity_type": "animal",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "ec_25c_ms_cm",
+          "unit": "mS/cm"
+        },
+        {
+          "column": "brix_pct",
+          "unit": "percent"
+        }
+      ],
+      "status": "planned",
+      "columns_verified": false
+    }
+  ]
+}

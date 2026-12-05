@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use Oasis Discovery, the unified telemetry schema, or any pre-registered hypothesis from this repository, please cite it as below."
+type: software
+title: "Oasis Discovery: Offline Cross-Kit Telemetry Fusion and Exploratory Analysis Engine"
+authors:
+  - family-names: "Haddad"
+    given-names: "Hicham"
+    orcid: "https://orcid.org/0009-0006-3958-1190"
+    affiliation: "Oasis Agritech"
+license: MIT
+repository-code: "https://github.com/oasisagritech/oasis-discovery"
+url: "https://oasisagritech.org/discovery/"
+version: "0.1.0"
+date-released: "2026-12-05"

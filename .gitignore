@@ -1,0 +1,6 @@
+__pycache__/
+*.duckdb
+.pytest_cache/
+*.egg-info/
+merged_multimodal_table.*
+examples/data/
