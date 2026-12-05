@@ -11,4 +11,5 @@ license: MIT
 repository-code: "https://github.com/oasisagritech/oasis-discovery"
 url: "https://oasisagritech.org/discovery/"
 version: "0.1.0"
+doi: 10.5281/zenodo.24876734
 date-released: "2026-12-05"
