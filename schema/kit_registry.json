@@ -1,5 +1,5 @@
 {
-  "description": "Registry of Oasis Agritech kits. core_metrics are PROPOSED column names and units; columns_verified is false until each kit's real export has been checked against them. status 'planned' means the kit repository does not exist yet.",
+  "description": "Registry of Oasis Agritech kits. core_metrics are PROPOSED column names and units; columns_verified is false until each kit's real export has been checked against them. status 'existing' means the kit repository exists; it does not mean the kit has been built.",
   "kits": [
     {
       "kit_slug": "herdwatch",
@@ -418,7 +418,7 @@
           "unit": "ppm"
         }
       ],
-      "status": "planned",
+      "status": "existing",
       "columns_verified": false
     },
     {
@@ -440,7 +440,7 @@
           "unit": "m3/m2/s"
         }
       ],
-      "status": "planned",
+      "status": "existing",
       "columns_verified": false
     },
     {
@@ -466,7 +466,441 @@
           "unit": "percent"
         }
       ],
-      "status": "planned",
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "hivepulse",
+      "display_name": "HivePulse",
+      "repo_name": "oasis-hivepulse",
+      "domain": "Insects & Bio-Inputs",
+      "primary_entity_type": "hive",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "brood_temp_c",
+          "unit": "degC"
+        },
+        {
+          "column": "mite_drop_per_day",
+          "unit": "1/d"
+        },
+        {
+          "column": "dominant_freq_hz",
+          "unit": "Hz"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "ammoniaeye",
+      "display_name": "AmmoniaEye",
+      "repo_name": "oasis-ammoniaeye",
+      "domain": "Aquaculture",
+      "primary_entity_type": "pond",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "tan_mg_l",
+          "unit": "mg/L"
+        },
+        {
+          "column": "unionized_nh3_mg_l",
+          "unit": "mg/L"
+        },
+        {
+          "column": "water_temp_c",
+          "unit": "degC"
+        },
+        {
+          "column": "do_mg_l",
+          "unit": "mg/L"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "solardry",
+      "display_name": "SolarDry",
+      "repo_name": "oasis-solardry",
+      "domain": "Crops & Water",
+      "primary_entity_type": "tray",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ],
+        [
+          "site_id",
+          "batch_id"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "tray_mass_g",
+          "unit": "g"
+        },
+        {
+          "column": "chamber_temp_c",
+          "unit": "degC"
+        },
+        {
+          "column": "chamber_rh_pct",
+          "unit": "percent"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "freshloop",
+      "display_name": "FreshLoop",
+      "repo_name": "oasis-freshloop",
+      "domain": "Post-harvest",
+      "primary_entity_type": "lot",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ],
+        [
+          "site_id",
+          "batch_id"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "kg",
+          "unit": "kg"
+        },
+        {
+          "column": "brix",
+          "unit": "degBrix"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "canopy-spectrum",
+      "display_name": "Canopy Spectrum",
+      "repo_name": "oasis-canopy-spectrum",
+      "domain": "Crops & Water",
+      "primary_entity_type": "plant",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "red_counts",
+          "unit": "count"
+        },
+        {
+          "column": "far_red_counts",
+          "unit": "count"
+        },
+        {
+          "column": "internode_mm",
+          "unit": "mm"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "leaf-headspace",
+      "display_name": "Leaf Headspace",
+      "repo_name": "oasis-leaf-headspace",
+      "domain": "Crops & Water",
+      "primary_entity_type": "plant",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "resistance_ohm",
+          "unit": "ohm"
+        },
+        {
+          "column": "rh_pct",
+          "unit": "percent"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "tray-brush",
+      "display_name": "Tray Brush",
+      "repo_name": "oasis-tray-brush",
+      "domain": "Crops & Water",
+      "primary_entity_type": "tray",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "tagged_mean_height_mm",
+          "unit": "mm"
+        },
+        {
+          "column": "stem_diameter_mm",
+          "unit": "mm"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "leaf-vibration",
+      "display_name": "Leaf Vibration",
+      "repo_name": "oasis-leaf-vibration",
+      "domain": "Crops & Water",
+      "primary_entity_type": "plant",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "velocity_rms_mm_s",
+          "unit": "mm/s"
+        },
+        {
+          "column": "assay_value",
+          "unit": "unitless"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "shoot-angle",
+      "display_name": "Shoot Angle",
+      "repo_name": "oasis-shoot-angle",
+      "domain": "Crops & Water",
+      "primary_entity_type": "plant",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "tip_x_px",
+          "unit": "px"
+        },
+        {
+          "column": "tip_y_px",
+          "unit": "px"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "drought-history",
+      "display_name": "Drought History",
+      "repo_name": "oasis-drought-history",
+      "domain": "Crops & Water",
+      "primary_entity_type": "pot",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "pot_mass_g",
+          "unit": "g"
+        },
+        {
+          "column": "water_added_g",
+          "unit": "g"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "xylempop",
+      "display_name": "XylemPop",
+      "repo_name": "oasis-xylempop",
+      "domain": "Crops & Water",
+      "primary_entity_type": "tree",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "events",
+          "unit": "count"
+        },
+        {
+          "column": "temp_c",
+          "unit": "degC"
+        },
+        {
+          "column": "rh_pct",
+          "unit": "percent"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "stemvolt",
+      "display_name": "StemVolt",
+      "repo_name": "oasis-stemvolt",
+      "domain": "Crops & Water",
+      "primary_entity_type": "tree",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "stem_soil_mv",
+          "unit": "mV"
+        },
+        {
+          "column": "light_mv",
+          "unit": "mV"
+        },
+        {
+          "column": "temp_c",
+          "unit": "degC"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "turgorclip",
+      "display_name": "TurgorClip",
+      "repo_name": "oasis-turgorclip",
+      "domain": "Crops & Water",
+      "primary_entity_type": "leaf",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "leaf_pf",
+          "unit": "pF"
+        },
+        {
+          "column": "gap_pf",
+          "unit": "pF"
+        },
+        {
+          "column": "leaf_c",
+          "unit": "degC"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "fluoroleaf",
+      "display_name": "FluoroLeaf",
+      "repo_name": "oasis-fluoroleaf",
+      "domain": "Crops & Water",
+      "primary_entity_type": "leaf",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "fo",
+          "unit": "count"
+        },
+        {
+          "column": "fm",
+          "unit": "count"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "rhizogrid",
+      "display_name": "RhizoGrid",
+      "repo_name": "oasis-rhizogrid",
+      "domain": "Crops & Water",
+      "primary_entity_type": "tree",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "diff_mv",
+          "unit": "mV"
+        },
+        {
+          "column": "depth_cm",
+          "unit": "cm"
+        },
+        {
+          "column": "soil_c",
+          "unit": "degC"
+        }
+      ],
+      "status": "existing",
       "columns_verified": false
     }
   ]

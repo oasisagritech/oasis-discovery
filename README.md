@@ -10,6 +10,9 @@ A small offline tool that takes the exports of several Oasis kits, checks they f
 3. `miner.py` – for each pair of readings from different kits and several time lags, it measures how they move together plot by plot, then checks the pattern holds across plots, applies a false-alarm correction (Benjamini-Hochberg) and a minimum strength (|rho| >= 0.3), and tests prediction on plots held out of training.
 4. `hypothesis_writer.py` – writes a draft plan for a confirmation test on new data.
 
+## Raw logger files
+The plant-signal loggers write `utc_ms` plus readings. `oasis_discovery.envelope.wrap_log(raw, out, site_id=..., entity_id=..., kit_slug=...)` adds the shared columns.
+
 ## Run
 ```
 pip install -e .[dev]
@@ -21,7 +24,7 @@ pytest -q
 - Readings flagged anything but `OK` are left out.
 - A link found here may run the other way or come from a shared cause (for example weather); lag 0 hides the direction.
 - One site cannot separate a relationship from that site's conditions; the scan warns each time.
-- `schema/kit_registry.json` lists 18 kits. Metric names for kits not yet built or not yet checked against real exports (`columns_verified: false`) are PROPOSED.
+- `schema/kit_registry.json` lists 33 kits. Metric names for kits not yet built or not yet checked against real exports (`columns_verified: false`) are PROPOSED.
 - A hypothesis file committed to git is not an independent registration. Register on OSF before collecting confirmation data.
 
 MIT licence. Author: Hicham Haddad (ORCID 0009-0006-3958-1190), Oasis Agritech.
