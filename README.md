@@ -24,7 +24,7 @@ pytest -q
 - Readings flagged anything but `OK` are left out.
 - A link found here may run the other way or come from a shared cause (for example weather); lag 0 hides the direction.
 - One site cannot separate a relationship from that site's conditions; the scan warns each time.
-- `schema/kit_registry.json` lists 33 kits. Metric names for kits not yet built or not yet checked against real exports (`columns_verified: false`) are PROPOSED.
+- `schema/kit_registry.json` lists all 39 kits on oasisagritech.org; five of them (status `planned`) have no repository yet. Metric names for kits not yet built or not yet checked against real exports (`columns_verified: false`) are PROPOSED.
 - A hypothesis file committed to git is not an independent registration. Register on OSF before collecting confirmation data.
 
 MIT licence. Author: Hicham Haddad (ORCID 0009-0006-3958-1190), Oasis Agritech.
