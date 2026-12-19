@@ -1,5 +1,5 @@
 {
-  "description": "Registry of Oasis Agritech kits. core_metrics are PROPOSED column names and units; columns_verified is false until each kit's real export has been checked against them. status 'existing' means the kit repository exists; it does not mean the kit has been built.",
+  "description": "Registry of Oasis Agritech kits. core_metrics are PROPOSED column names and units; columns_verified is false until each kit's real export has been checked against them. status 'existing' means the kit repository exists; it does not mean the kit has been built. status 'planned' means the kit is listed on oasisagritech.org but has no repository yet (repo_name is null).",
   "kits": [
     {
       "kit_slug": "herdwatch",
@@ -901,6 +901,182 @@
         }
       ],
       "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "phytolisten",
+      "display_name": "PhytoListen",
+      "repo_name": "oasis-phytolisten",
+      "domain": "Crops & Water",
+      "primary_entity_type": "pot",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "kept_clicks",
+          "unit": "count"
+        },
+        {
+          "column": "hours",
+          "unit": "h"
+        }
+      ],
+      "status": "existing",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "barnair",
+      "display_name": "BarnAir",
+      "repo_name": null,
+      "domain": "Livestock & Dairy",
+      "primary_entity_type": "barn",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "globe_temp_c",
+          "unit": "degC"
+        },
+        {
+          "column": "nh3_ppm",
+          "unit": "ppm"
+        },
+        {
+          "column": "co2_ppm",
+          "unit": "ppm"
+        },
+        {
+          "column": "fan_power_w",
+          "unit": "W"
+        }
+      ],
+      "status": "planned",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "pumpledger",
+      "display_name": "PumpLedger",
+      "repo_name": null,
+      "domain": "Crops & Water",
+      "primary_entity_type": "well",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "pumped_volume_m3",
+          "unit": "m3"
+        },
+        {
+          "column": "pressure_bar",
+          "unit": "bar"
+        },
+        {
+          "column": "energy_kwh",
+          "unit": "kWh"
+        }
+      ],
+      "status": "planned",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "siloguard",
+      "display_name": "SiloGuard",
+      "repo_name": null,
+      "domain": "Post-harvest",
+      "primary_entity_type": "store",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "grain_temp_c",
+          "unit": "degC"
+        },
+        {
+          "column": "rh_pct",
+          "unit": "percent"
+        },
+        {
+          "column": "co2_ppm",
+          "unit": "ppm"
+        }
+      ],
+      "status": "planned",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "greenhousepulse",
+      "display_name": "GreenHousePulse",
+      "repo_name": null,
+      "domain": "Crops & Water",
+      "primary_entity_type": "greenhouse",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "vpd_kpa",
+          "unit": "kPa"
+        },
+        {
+          "column": "dewpoint_margin_c",
+          "unit": "degC"
+        },
+        {
+          "column": "relative_light_pct",
+          "unit": "percent"
+        }
+      ],
+      "status": "planned",
+      "columns_verified": false
+    },
+    {
+      "kit_slug": "rootwater",
+      "display_name": "RootWater",
+      "repo_name": null,
+      "domain": "Crops & Water",
+      "primary_entity_type": "plot",
+      "join_keys": [
+        [
+          "site_id",
+          "entity_id",
+          "timestamp_utc"
+        ]
+      ],
+      "core_metrics": [
+        {
+          "column": "soil_tension_kpa",
+          "unit": "kPa"
+        },
+        {
+          "column": "depth_cm",
+          "unit": "cm"
+        }
+      ],
+      "status": "planned",
       "columns_verified": false
     }
   ]
