@@ -1,0 +1,43 @@
+name: Release on version bump
+
+# Makes a GitHub release (and so a Zenodo DOI) only when the
+# version in CITATION.cff changes on main and that version has
+# no tag yet. Ordinary pushes, and merging this file, do nothing.
+
+on:
+  push:
+    branches: [main]
+    paths: [CITATION.cff]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Read version
+        id: v
+        run: |
+          v=$(grep -E '^version:' CITATION.cff | head -1 | sed -E 's/^version:[[:space:]]*"?([^"]+)"?.*/\1/')
+          echo "tag=v$v" >> "$GITHUB_OUTPUT"
+      - name: Release if the tag is new
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.v.outputs.tag }}
+        run: |
+          if git rev-parse -q --verify "refs/tags/$TAG" >/dev/null; then
+            echo "$TAG already exists, nothing to do"; exit 0
+          fi
+          notes=""
+          if [ -f RELEASE_NOTES.md ]; then
+            notes=$(awk -v t="$TAG" '$0 ~ "^## "t"([ (]|$)" {f=1; next} /^## / {f=0} f' RELEASE_NOTES.md)
+          fi
+          if [ -n "$notes" ]; then
+            gh release create "$TAG" --target "$GITHUB_SHA" --title "$TAG" --notes "$notes"
+          else
+            gh release create "$TAG" --target "$GITHUB_SHA" --title "$TAG" --generate-notes
+          fi
