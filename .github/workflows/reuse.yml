@@ -1,0 +1,23 @@
+name: Licence check (REUSE)
+
+# Checks that every file has a licence and copyright notice, from REUSE.toml or the file itself.
+# It changes nothing and publishes nothing.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  reuse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "reuse==6.3.0"
+      - run: reuse lint

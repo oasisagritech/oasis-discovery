@@ -31,3 +31,9 @@ MIT licence. Author: Hicham Haddad (ORCID 0009-0006-3958-1190), Oasis Agritech.
 
 ## Cite
 Haddad H. (2026). Oasis Discovery v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24876734
+
+## Use of AI
+
+Much of this repository (code, designs and documentation) was produced with generative AI tools, including Anthropic's Claude, OpenAI Codex and Google Gemini, under the direction of the author. Check anything here before you rely on it. See [AI-USE.md](.github/AI-USE.md) and [how generative AI was used](https://oasisagritech.org/pricing/#ai).
+
+The [`LICENSES/`](LICENSES/) folder and [`REUSE.toml`](REUSE.toml) record which licence covers each file, in the machine-readable [REUSE](https://reuse.software/) format. Security problems: see [SECURITY.md](.github/SECURITY.md). Contributions: see [CONTRIBUTING.md](.github/CONTRIBUTING.md).
