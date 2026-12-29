@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "oasis-discovery"
-version = "0.1.0"
+version = "0.2.0"
 description = "Offline cross-kit telemetry merger and exploratory analysis engine for Oasis Agritech kits."
 readme = "README.md"
 license = { text = "MIT" }

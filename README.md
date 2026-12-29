@@ -30,7 +30,7 @@ pytest -q
 MIT licence. Author: Hicham Haddad (ORCID 0009-0006-3958-1190), Oasis Agritech.
 
 ## Cite
-Haddad H. (2026). Oasis Discovery v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24876734
+Haddad H. (2026). Oasis Discovery v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24876734
 
 ## Use of AI
 
